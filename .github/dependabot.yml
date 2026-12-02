@@ -8,3 +8,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # @types/node follows the oldest Node OpenClaw supports (24.16); raise it when OpenClaw raises its floor.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
