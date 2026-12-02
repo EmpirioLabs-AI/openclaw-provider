@@ -30,7 +30,8 @@ describe("package metadata", () => {
   it("declares the OpenClaw compatibility fields ClawHub requires", () => {
     expect(pkg.openclaw.extensions).toEqual(["./dist/index.js"]);
     expect(pkg.openclaw.compat.pluginApi).toMatch(/^>=\d{4}\.\d+\.\d+/);
-    expect(pkg.openclaw.build.openclawVersion).toBe(pkg.devDependencies.openclaw);
+    // `npm run build` sets this from the installed openclaw dev dependency.
+    expect(pkg.openclaw.build.openclawVersion, "run npm run build").toBe(pkg.devDependencies.openclaw);
     expect(pkg.openclaw.install.npmSpec).toBe(PACKAGE_NAME);
     expect(pkg.openclaw.install.clawhubSpec).toBe(`clawhub:${PACKAGE_NAME}`);
     expect(pkg.peerDependencies.openclaw).toBe(pkg.openclaw.compat.pluginApi);

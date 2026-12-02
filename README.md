@@ -98,7 +98,7 @@ The plugin sends requests only to `https://api.empiriolabs.ai` (or the base URL 
 
 ```bash
 npm install
-npm run build              # compile to dist/
+npm run build              # compile to dist/ and record the installed OpenClaw version in package.json
 npm run typecheck
 npm test                   # unit tests with mocked HTTP
 npm run inspect            # OpenClaw Plugin Inspector on the packed files (after a build)
