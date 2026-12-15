@@ -188,7 +188,7 @@ jobs:
       actions: read
       contents: read
       id-token: write # ClawHub trusted publishing
-    uses: openclaw/clawhub/.github/workflows/package-publish.yml@dfb087d90079c84f74ed0c5de27c302696d42178 # v0.27.0
+    uses: openclaw/clawhub/.github/workflows/package-publish.yml@2ceadb2242b112ddf23c451dae9c52aa8cf11f9f # v0.28.0
     with:
       dry_run: false
       owner: empiriolabs
